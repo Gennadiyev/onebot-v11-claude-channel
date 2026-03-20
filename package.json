@@ -1,0 +1,18 @@
+{
+  "name": "onebot-v11-claude-channel",
+  "version": "0.0.1",
+  "description": "Claude Code channel plugin that bridges QQ messages via the OneBot V11 protocol",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "onebot-v11": {
+      "command": "bun",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/src/index.ts"],
+      "env": {
+        "ALL_PROXY": "",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": ""
+      }
+    }
+  }
+}

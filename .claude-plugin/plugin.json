@@ -1,0 +1,11 @@
+{
+  "name": "onebot-v11",
+  "version": "0.0.1",
+  "description": "Claude Code channel plugin that bridges QQ messages via the OneBot V11 protocol",
+  "author": {
+    "name": "Kun"
+  },
+  "repository": "https://github.com/Gennadiyev/onebot-v11-claude-channel",
+  "license": "MIT",
+  "keywords": ["channel", "qq", "onebot", "onebot-v11", "napcat"]
+}
