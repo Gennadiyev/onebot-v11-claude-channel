@@ -2,6 +2,8 @@
 
 A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) channel plugin that bridges QQ messages via the [OneBot V11](https://github.com/botuniverse/onebot-11) protocol. Works with [NapCat](https://github.com/NapNeko/NapCatQQ), LLOneBot, go-cqhttp, and other OneBot V11 implementations.
 
+Built on the [Claude Code Channels API](https://code.claude.com/docs/en/channels-reference).
+
 ## Prerequisites
 
 - [Bun](https://bun.sh/) runtime
